@@ -74,7 +74,6 @@ Everything profiled for Zambo is published on APIs.io rather than in this reposi
 
 ### APIs (11)
 
-- [zambo-dev Day Pass API](https://apis.io/apis/zambo-dev/zambo-dev-day-pass-api/) — The Day Pass API from zambo-dev — 1 operation(s) for day pass.
 - [zambo-dev Discovery API](https://apis.io/apis/zambo-dev/zambo-dev-discovery-api/) — Agent and capability discovery, routing, traction data
 - [zambo-dev GEO API](https://apis.io/apis/zambo-dev/zambo-dev-geo-api/) — Crawl telemetry and discoverability endpoints
 - [zambo-dev Handover API](https://apis.io/apis/zambo-dev/zambo-dev-handover-api/) — The Handover API from zambo-dev — 6 operation(s) for handover.
@@ -85,6 +84,7 @@ Everything profiled for Zambo is published on APIs.io rather than in this reposi
 - [zambo-dev ZAMBOT API](https://apis.io/apis/zambo-dev/zambo-dev-zambot-api/) — Agent Evolution Engine - swarm wisdom sparks
 - [zambo-dev ZAMBRO API](https://apis.io/apis/zambo-dev/zambo-dev-zambro-api/) — Opportunity scanner and builder intelligence
 - [Zambo Capabilities API](https://apis.io/apis/zambo-dev/zambo-dev-capabilities-api/) — Full endpoint catalog
+- [Zambo Day Pass API](https://apis.io/apis/zambo-dev/zambo-dev-day-pass-api/) — The Day Pass API from Zambo, for day pass.
 
 ### Published properties
 
@@ -172,18 +172,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 62.0** — strong · rubric 0.27.0 · scored 2026-12-06
+**Kin Score 64.1** — strong · rubric 0.30.0 · scored 2026-12-07
 
 | Facet | Score |
 |---|---|
-| Discoverability | 81.7 |
-| Contract quality | 50.1 |
+| Discoverability | 91.7 |
+| Contract quality | 58.2 |
 | Contract governance | 22.0 |
-| Operational transparency | 47.4 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 66.0 |
-| Access clarity | 86.8 |
+| Access clarity | 85.1 |
 
-**Agent readiness 54.1** — agent-ready (gated down from agent-native)
+**Agent readiness 53.0** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -209,6 +209,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | mostly (partial credit) |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 32.7** — Horizontal (data, software, accessibility, platform)
 
